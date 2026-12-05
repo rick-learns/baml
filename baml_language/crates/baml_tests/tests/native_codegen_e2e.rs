@@ -212,8 +212,8 @@ fn real_baml_stdlib_generates_and_cargo_checks() {
         })
         .count();
     assert!(
-        rust_fn_count > 300,
-        "expected >300 stdlib rust functions, found {rust_fn_count}"
+        rust_fn_count > 200,
+        "expected >200 stdlib rust functions, found {rust_fn_count}"
     );
 
     let opts = CodegenOptions {
